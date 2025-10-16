@@ -30,4 +30,4 @@ data = pd.DataFrame({
 
 # 6. Save the scraped data to a CSV file
 data.to_csv("news_data.csv", index=False, encoding="utf-8")
-print("✅ Data successfully saved to 'news_data.csv'")
+print("Data successfully saved to 'news_data.csv'")
